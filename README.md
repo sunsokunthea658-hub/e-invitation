@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Wedding Invitation (React + Bootstrap, Khmer / English)
 
 Digital wedding invitation:
@@ -178,3 +179,6 @@ After you have your real address, also set `siteUrl` in `src/data/config.js` (us
 ## Please check the Khmer text
 
 The Khmer wording (greetings, ceremony names, RSVP text) is a draft. Have a Khmer speaker in your family read it and adjust `src/i18n.js` and `src/data/config.js` before you send it out.
+=======
+# e-invitation
+>>>>>>> e85725597636a5216a7738ea77131bfd5625228f
