@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="100" viewBox="-12 0 124 100">
+  <!--
+    Lotus emblem, drawn as outlined petals. Used as an icon (divider, envelope seal).
+    In CSS it is used as a mask, so only its shape matters and you can give it any colour.
+  -->
+  <defs>
+    <!-- a petal ring: outer petal with a smaller petal cut out of it -->
+    <path id="ring" fill-rule="evenodd"
+      d="M50 82 C31 63 31 33 50 6 C69 33 69 63 50 82Z M50 74 C38 60 38 36 50 17 C62 36 62 60 50 74Z"/>
+  </defs>
+  <g fill="#c9a45a">
+    <use href="#ring" transform="translate(50 84) rotate(-66) scale(0.82) translate(-50 -84)"/>
+    <use href="#ring" transform="translate(50 84) rotate(66) scale(0.82) translate(-50 -84)"/>
+    <use href="#ring" transform="translate(50 84) rotate(-34) scale(0.93) translate(-50 -84)"/>
+    <use href="#ring" transform="translate(50 84) rotate(34) scale(0.93) translate(-50 -84)"/>
+    <use href="#ring"/>
+    <!-- dots between the petals -->
+    <circle cx="50" cy="3.5" r="2.4"/>
+    <!-- base / bowl -->
+    <path d="M22 88 C36 80 64 80 78 88 C64 97 36 97 22 88Z"/>
+  </g>
+</svg>

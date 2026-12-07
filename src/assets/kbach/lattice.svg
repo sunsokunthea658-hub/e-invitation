@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!--
+    Seamless background tile: diamond lattice with a lotus rosette in every diamond
+    and a smaller one where four diamonds meet. Stylised after Khmer kbach patterns.
+    Change the colour by replacing #c9a45a. Used in src/styles.css.
+  -->
+  <defs>
+    <g id="rosette" fill="none" stroke="#c9a45a" stroke-width="1.3" stroke-linejoin="round">
+      <path id="petal" d="M0 -3 C5.5 -9 5.5 -17 0 -24 C-5.5 -17 -5.5 -9 0 -3Z"/>
+      <use href="#petal" transform="rotate(90)"/>
+      <use href="#petal" transform="rotate(180)"/>
+      <use href="#petal" transform="rotate(270)"/>
+      <path id="petal-s" d="M0 -3 C3.2 -7 3.2 -12 0 -16 C-3.2 -12 -3.2 -7 0 -3Z" transform="rotate(45)"/>
+      <use href="#petal-s" transform="rotate(90)"/>
+      <use href="#petal-s" transform="rotate(180)"/>
+      <use href="#petal-s" transform="rotate(270)"/>
+      <circle r="2.4" fill="#c9a45a" stroke="none"/>
+    </g>
+  </defs>
+
+  <!-- diamond frame, touches the neighbouring tiles at its four points -->
+  <path d="M60 0 L120 60 L60 120 L0 60Z" fill="none" stroke="#c9a45a" stroke-width="1.2"/>
+  <path d="M60 10 L110 60 L60 110 L10 60Z" fill="none" stroke="#c9a45a" stroke-width="0.7" stroke-dasharray="1.5 3.5" stroke-linecap="round"/>
+
+  <!-- big rosette in the middle -->
+  <use href="#rosette" transform="translate(60 60)"/>
+
+  <!-- small rosettes at the four corners (the quarters join up between tiles) -->
+  <use href="#rosette" transform="translate(0 0) scale(0.55)"/>
+  <use href="#rosette" transform="translate(120 0) scale(0.55)"/>
+  <use href="#rosette" transform="translate(0 120) scale(0.55)"/>
+  <use href="#rosette" transform="translate(120 120) scale(0.55)"/>
+
+  <!-- beads on the diamond edges -->
+  <g fill="#c9a45a">
+    <circle cx="30" cy="30" r="1.8"/>
+    <circle cx="90" cy="30" r="1.8"/>
+    <circle cx="30" cy="90" r="1.8"/>
+    <circle cx="90" cy="90" r="1.8"/>
+  </g>
+</svg>

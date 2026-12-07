@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="60" viewBox="0 0 40 60">
+  <!-- A single lotus petal. Used for the falling petals in the background. -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1d6"/>
+      <stop offset="0.55" stop-color="#f4c9a0"/>
+      <stop offset="1" stop-color="#e59ab0"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 2 C34 16 37 40 20 58 C3 40 6 16 20 2Z" fill="url(#g)" stroke="#d9a35a" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M20 12 V50" stroke="#d9a35a" stroke-width="0.9" stroke-linecap="round" opacity="0.6"/>
+</svg>
